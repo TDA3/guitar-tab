@@ -1,0 +1,16 @@
+0.Ew
+0.Ew_inv
+1.Ew
+1.Ew_inv
+2.Ew
+2.Ew_inv
+3.Ew
+3.Ew_inv
+4.Ew
+4.Ew_inv
+5.Ew
+5.Ew_inv
+6.Ew
+6.Ew_inv
+7.Ew
+7.Ew_inv
